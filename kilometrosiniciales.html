@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Acceso al formulario</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding-top: 50px; }
+    input, button { font-size: 1.2em; padding: 10px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h2>Ingresa tu código de acceso</h2>
+  <input type="text" id="codigo" placeholder="Ej: A123" maxlength="4">
+  <br>
+  <button onclick="redirigir()">Entrar</button>
+
+  <script>
+    const enlaces = {
+      'T301': 'https://docs.google.com/forms/d/e/1FAIpQLSfpf58dtPS0Cg4MeGUIAxbhrHrcAe2wsFGui7H5TKKGSAF8Bg/viewform?usp=pp_url&entry.257138084=Tamir+Mokretsov+Sitdikov+(T301)',
+      'Y118': 'https://docs.google.com/forms/d/e/1FAIpQLSfpf58dtPS0Cg4MeGUIAxbhrHrcAe2wsFGui7H5TKKGSAF8Bg/viewform?usp=pp_url&entry.257138084=Yasmina+Said+Boudamki+(Y118)',
+      'G222': 'https://docs.google.com/forms/d/e/1FAIpQLSfpf58dtPS0Cg4MeGUIAxbhrHrcAe2wsFGui7H5TKKGSAF8Bg/viewform?usp=pp_url&entry.257138084=Gaizka+Hernando+Elu+(G222)',
+      'M564': 'https://docs.google.com/forms/d/e/1FAIpQLSfpf58dtPS0Cg4MeGUIAxbhrHrcAe2wsFGui7H5TKKGSAF8Bg/viewform?usp=pp_url&entry.257138084=Maria+Garcia+Galan+(M564)',
+      'K947': 'https://docs.google.com/forms/d/e/1FAIpQLSfpf58dtPS0Cg4MeGUIAxbhrHrcAe2wsFGui7H5TKKGSAF8Bg/viewform?usp=pp_url&entry.257138084=Khadija+Zerouali+(K947)',
+      'S812': 'https://docs.google.com/forms/d/e/1FAIpQLSfpf58dtPS0Cg4MeGUIAxbhrHrcAe2wsFGui7H5TKKGSAF8Bg/viewform?usp=pp_url&entry.257138084=Sandra+Patricia+Chima+Soto+(S812)',
+      'J150': 'https://docs.google.com/forms/d/e/1FAIpQLSfpf58dtPS0Cg4MeGUIAxbhrHrcAe2wsFGui7H5TKKGSAF8Bg/viewform?usp=pp_url&entry.257138084=Javier+Aznar+Navascues+(J150)',
+      'S327': 'https://docs.google.com/forms/d/e/1FAIpQLSfpf58dtPS0Cg4MeGUIAxbhrHrcAe2wsFGui7H5TKKGSAF8Bg/viewform?usp=pp_url&entry.257138084=Sergio+Orduña+Legaz+(S327)',
+      'L074': 'https://docs.google.com/forms/d/e/1FAIpQLSfpf58dtPS0Cg4MeGUIAxbhrHrcAe2wsFGui7H5TKKGSAF8Bg/viewform?usp=pp_url&entry.257138084=Leire+Torres+Castro+(L074)',
+      'A441': 'https://docs.google.com/forms/d/e/1FAIpQLSfpf58dtPS0Cg4MeGUIAxbhrHrcAe2wsFGui7H5TKKGSAF8Bg/viewform?usp=pp_url&entry.257138084=Ángel+Julián+Martínez+(A441)',
+      'A298': 'https://docs.google.com/forms/d/e/1FAIpQLSfpf58dtPS0Cg4MeGUIAxbhrHrcAe2wsFGui7H5TKKGSAF8Bg/viewform?usp=pp_url&entry.257138084=Ángel+Julián+Gurrea+(A298)',
+      'F559': 'https://docs.google.com/forms/d/e/1FAIpQLSfpf58dtPS0Cg4MeGUIAxbhrHrcAe2wsFGui7H5TKKGSAF8Bg/viewform?usp=pp_url&entry.257138084=Fernando+Esteban+Julián+(F559)'
+    };
+
+    function redirigir() {
+      const codigo = document.getElementById("codigo").value.toUpperCase().trim();
+      if (enlaces[codigo]) {
+        window.location.href = enlaces[codigo];
+      } else {
+        alert("Código no válido. Intenta de nuevo.");
+      }
+    }
+  </script>
+</body>
+</html>
+
